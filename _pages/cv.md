@@ -9,4 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV here](http://jeunsom.github.io/files/EunSomJeon_CV_23_08.pdf)
+[Download CV here](http://jeunsom.github.io/files/EunSomJeon_CV_v2.pdf)
+
+Updated: 12-07-26
